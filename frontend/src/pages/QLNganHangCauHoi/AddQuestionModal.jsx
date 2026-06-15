@@ -182,9 +182,9 @@ const AddQuestionModal = ({ open, onClose, onSuccess, edit = false, view = false
         okText={`Lưu`}
         cancelText="Huỷ"
         destroyOnHidden
-        width={700}
+        width={900}
         footer={view ? null : undefined}
-        style={{ maxHeight: 600, overflowY: 'auto' }}
+        // style={{ maxHeight: 600, overflowY: 'auto' }}
       >
         {!view && (
           <>

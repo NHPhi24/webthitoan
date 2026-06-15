@@ -169,7 +169,7 @@ const QuestionBank = () => {
       title: 'Độ khó',
       dataIndex: 'level',
       key: 'level',
-      width: 90,
+      width: 120,
       render: (level) => <span>{String(level) === '1' ? 'Nâng cao' : 'Cơ bản'}</span>,
     },
     {
@@ -186,7 +186,7 @@ const QuestionBank = () => {
       title: 'Người tạo',
       dataIndex: 'teacher_id',
       key: 'teacher_id',
-      width: 120,
+      width: 150,
       render: (teacher_id) => {
         const user = users.find((u) => u.id === teacher_id);
         return <span>{user ? user.full_name : teacher_id}</span>;

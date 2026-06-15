@@ -423,7 +423,7 @@ const ImportQuestionModal = ({ visible, onClose, onImport, onImported }) => {
       open={visible}
       onCancel={onClose}
       width={1000}
-      style={{ maxHeight: '600px', overflowY: 'auto' }}
+      // style={{ maxHeight: '600px', overflowY: 'auto' }}
       footer={[
         <Button key="export" icon={<DownloadOutlined />} onClick={handleExportTemplate}>
           Tải file mẫu Excel
